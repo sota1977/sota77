@@ -2,13 +2,22 @@
 
 # Continente — Norte a Sul
 
+#EXTINF:-1 tvg-id="n/a",Moledo surftotal
+https://praias.praiascams.workers.dev/moledo.m3u8
+
 #EXTINF:-1 tvg-id="n/a",Vila Praia de Ancora
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/bcvilapraiadeancora/playlist.m3u8
 
+#EXTINF:-1 tvg-id="n/a",Vila Praia de Ancora surftotal
+https://praias.praiascams.workers.dev/ancora.m3u8
+
 #EXTINF:-1 tvg-id="n/a",Viana do Castelo Afife Arda
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/bcafife/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Viana do Castelo surftotal
+https://praias.praiascams.workers.dev/feelviana.m3u8
 
 #EXTINF:-1 tvg-id="n/a",Viana do Castelo Cabedelo
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
@@ -34,9 +43,21 @@ https://video-auth1.iol.pt/beachcam/bcofir/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/bcapulia/playlist.m3u8
 
+#EXTINF:-1 tvg-id="n/a",Aguçadoura surftotal
+https://praias.praiascams.workers.dev/agucadoura.m3u8
+
 #EXTINF:-1 tvg-id="n/a",Caxinas Macaco 17
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/bccaxinas/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Azurara surftotal
+https://praias.praiascams.workers.dev/azurara.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia da Árvore Areal surftotal
+https://praias.praiascams.workers.dev/areal.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Cabo do Mundo surftotal
+https://praias.praiascams.workers.dev/cabodomundo.m3u8
 
 #EXTINF:-1 tvg-id="n/a",Leça da Palmeira
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
@@ -50,6 +71,9 @@ https://video-auth1.iol.pt/beachcam/bcfarolleca/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/matosinhos/playlist.m3u8
 
+#EXTINF:-1 tvg-id="n/a",Matosinhos surftotal
+https://praias.praiascams.workers.dev/matosinhos.m3u8
+
 #EXTINF:-1 tvg-id="n/a",Porto Homem do Leme
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/bchomemdoleme/playlist.m3u8
@@ -62,17 +86,29 @@ https://video-auth1.iol.pt/beachcam/bccarneiro/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/bccanidelo/playlist.m3u8
 
+#EXTINF:-1 tvg-id="n/a",Espinho Vista Aérea surftotal
+https://praias.praiascams.workers.dev/casinoespinho.m3u8
+
 #EXTINF:-1 tvg-id="n/a",Espinho
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/espinho/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Espinho surftotal
+https://praias.praiascams.workers.dev/espinho.m3u8
 
 #EXTINF:-1 tvg-id="n/a",Espinho Silvade
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/bcsilvade/playlist.m3u8
 
+#EXTINF:-1 tvg-id="n/a",Espinho Silvalde surftotal
+https://praias.praiascams.workers.dev/cagas.m3u8
+
 #EXTINF:-1 tvg-id="n/a",Esmoriz
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/esmoriz/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Cortegaça Pontão surftotal
+https://praias.praiascams.workers.dev/cortegacapontaosurf.m3u8
 
 #EXTINF:-1 tvg-id="n/a",Furadouro
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
@@ -89,6 +125,9 @@ https://video-auth1.iol.pt/beachcam/bcfarolbarra/playlist.m3u8
 #EXTINF:-1 tvg-id="n/a",Praia da Barra
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/aveiro/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia da Barra Norte surftotal
+https://praias.praiascams.workers.dev/pauloferrao.m3u8
 
 #EXTINF:-1 tvg-id="n/a",Costa Nova
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
@@ -129,6 +168,9 @@ https://video-auth1.iol.pt/beachcam/figueiradafoz/playlist.m3u8
 #EXTINF:-1 tvg-id="n/a",Figueira da Foz Cabedelo
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/bcfigueiracabeledo/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Figueira da Foz Cabedelo surftotal
+https://praias.praiascams.workers.dev/cabedelofigueira.m3u8
 
 #EXTINF:-1 tvg-id="n/a",Praia Osso da Baleia
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
@@ -185,6 +227,9 @@ https://hls.cdn-surfline.com/ireland/pt-nazare/playlist.m3u8
 #EXTINF:-1 tvg-id="n/a",Nazaré Praia da Vila
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/nazarepraiadavila/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Nazaré surftotal
+https://praias.praiascams.workers.dev/nazaresul.m3u8
 
 #EXTINF:-1 tvg-id="n/a",Nazaré Porto de Abrigo
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
@@ -258,6 +303,9 @@ https://video-auth1.iol.pt/beachcam/bcareiabranca/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/vimeiro/playlist.m3u8
 
+#EXTINF:-1 tvg-id="n/a",Santa Cruz Praia do Navio surftotal
+https://praias.praiascams.workers.dev/naviosantacruz.m3u8
+
 #EXTINF:-1 tvg-id="n/a",Santa Cruz Norte Física
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/bcsantacruzcentro/playlist.m3u8
@@ -289,6 +337,9 @@ https://hls.cdn-surfline.com/ireland/pt-ribeiradeilhas/playlist.m3u8
 #EXTINF:-1 tvg-id="n/a",Ribeira d'Ilhas Close-Up Surfline
 #EXTVLCOPT:http-referrer=https://www.surfline.com/
 https://hls.cdn-surfline.com/ireland/pt-ribeiradeilhascloseup/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Ericeira / Ribeira d'Ilhas surftotal
+https://praias.praiascams.workers.dev/ericeira.m3u8
 
 #EXTINF:-1 tvg-id="n/a",Ericeira Reef Pedra Branca
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
@@ -333,6 +384,9 @@ https://video-auth1.iol.pt/beachcam/bcpraiapequena/playlist.m3u8
 #EXTINF:-1 tvg-id="n/a",Praia Grande Norte
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/praiagrande/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia Grande Panorâmica surftotal
+https://praias.praiascams.workers.dev/praiagrandepanoramica.m3u8
 
 #EXTINF:-1 tvg-id="n/a",Praia Grande Sul
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
@@ -406,9 +460,15 @@ https://hls.cdn-surfline.com/ireland/pt-carcavelos/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://www.surfline.com/
 https://hls.cdn-surfline.com/ireland/pt-carcavelosreef/playlist.m3u8
 
+#EXTINF:-1 tvg-id="n/a",Carcavelos surftotal
+https://praias.praiascams.workers.dev/carcavelossecret.m3u8
+
 #EXTINF:-1 tvg-id="n/a",Carcavelos Calhau
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/carcavelos2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Carcavelos Calhau HD surftotal
+https://praias.praiascams.workers.dev/carcaveloscalhau.m3u8
 
 #EXTINF:-1 tvg-id="n/a",Praia da Torre
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
@@ -474,6 +534,9 @@ https://video-auth1.iol.pt/beachcam/costacaparicacds/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://www.surfline.com/
 https://hls.cdn-surfline.com/ireland/pt-cdscaparica/playlist.m3u8
 
+#EXTINF:-1 tvg-id="n/a",Costa da Caparica CDS surftotal
+https://praias.praiascams.workers.dev/caparica.m3u8
+
 #EXTINF:-1 tvg-id="n/a",Caparica CDS Sul
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/costacaparicabernard/playlist.m3u8
@@ -517,6 +580,9 @@ https://hls.cdn-surfline.com/ireland/pt-fontedatelhafront/playlist.m3u8
 #EXTINF:-1 tvg-id="n/a",Fonte da Telha
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/fontedatelha/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Fonte da Telha surftotal
+https://praias.praiascams.workers.dev/fontedatelha.m3u8
 
 #EXTINF:-1 tvg-id="n/a",Fonte da Telha SUL
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
@@ -704,6 +770,9 @@ https://video-auth1.iol.pt/beachcam/bcloule1/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/bcloule2/playlist.m3u8
 
+#EXTINF:-1 tvg-id="n/a",Quarteira surftotal
+https://praias.praiascams.workers.dev/quarteira.m3u8
+
 #EXTINF:-1 tvg-id="n/a",Quarteira Este
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/bcloule3/playlist.m3u8
@@ -753,6 +822,9 @@ https://video-auth1.iol.pt/beachcam/bcfaja/playlist.m3u8
 #EXTINF:-1 tvg-id="n/a",Madeira Maiata
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/bcmaiata/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Machico (Madeira) surftotal
+https://praias.praiascams.workers.dev/machico.m3u8
 
 #EXTINF:-1 tvg-id="n/a",Porto Santo
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
