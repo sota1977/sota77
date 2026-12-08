@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portugal Beach Cams in VLC</title>
+<meta property="og:title" content="Portugal beach cams, live in VLC">
+<meta property="og:description" content="Almost 200 live beach cameras, north to south. Steps for iPhone, Android, Mac and Windows.">
+<meta name="claude:search" content="A how-to page for watching live Portuguese beach cameras in the free VLC player. It gives one playlist link with a copy button and step-by-step tabs for iPhone, Android, Mac and Windows. Ocean-blue header with drawn waves over a sandy page, like a beach information board.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap">
+<style>
+/* VOICE: friendly, practical, short sentences — a note for friends.
+   IDEA: a beach information board: blue sea panel on top, sand below, steps like a posted sign.
+   PICTURE: layered Atlantic waves with a cam on a pole, then the working link + device tabs.
+   COLOUR and TYPE: Atlantic #0b4f7c dominant, sand #f6ecd9 support, buoy orange #ff6a1a accent; Rubik.
+   LAYOUT: sea band with title and link card, tabs, numbered steps, good-to-know list. */
+:root{color-scheme:light dark;
+ --bg:light-dark(#f6ecd9,#0b1a24);--card:light-dark(#fffaf1,#11283a);--ink:light-dark(#18242c,#eaf1f5);
+ --mute:light-dark(#5b6870,#9fb3c0);--sea:light-dark(#0b4f7c,#0a3a5c);--sea2:light-dark(#1572a8,#11507c);
+ --foam:#e9f6ff;--acc:#ff6a1a;--line:light-dark(#e2d6bf,#1f3a4f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.sea{background:var(--sea);color:#fff;position:relative;padding:clamp(28px,5vw,56px) max(5vw,16px) 0}
+.wrap{max-width:860px;margin:0 auto}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.05;margin:0 0 10px;text-wrap:balance;font-weight:700}
+.lead{font-size:17px;margin:0 0 22px;max-width:56ch;color:#d6ebf8}
+.linkcard{background:var(--card);color:var(--ink);border-radius:16px;padding:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;box-shadow:0 10px 30px rgb(0 0 0/.18);position:relative;z-index:2}
+.linkcard code{flex:1 1 280px;font:15px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;overflow-wrap:anywhere;background:light-dark(#f1e7d3,#0b1f2e);padding:10px 12px;border-radius:10px}
+button{font:inherit;cursor:pointer}
+.copy{background:var(--acc);color:#fff;border:0;border-radius:10px;min-height:44px;padding:0 18px;font-weight:500}
+.copy:focus-visible,.tab:focus-visible{outline:3px solid #ffd2b8;outline-offset:2px}
+.waves{display:block;width:100%;height:clamp(70px,12vw,120px);margin-top:-30px}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.tab{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;min-height:44px;padding:0 18px;font-weight:500}
+.tab[aria-selected=true]{background:var(--sea2);border-color:var(--sea2);color:#fff}
+.panel{background:var(--card);border-radius:16px;padding:clamp(18px,3vw,28px);border:1px solid var(--line)}
+.panel[hidden]{display:none}
+h2{font-size:24px;margin:0 0 4px}
+.get{margin:0 0 18px;color:var(--mute)}
+.get a{color:var(--sea2);font-weight:500}
+ol.steps{list-style:none;counter-reset:s;margin:0;padding:0}
+ol.steps>li{counter-increment:s;position:relative;padding:0 0 16px 48px}
+ol.steps>li::before{content:counter(s);position:absolute;left:0;top:-2px;width:32px;height:32px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-weight:700}
+b.ui{font-weight:500;background:light-dark(#efe3cb,#173349);padding:1px 7px;border-radius:6px;white-space:nowrap}
+kbd{font:13px ui-monospace,Menlo,monospace;border:1px solid var(--line);border-radius:5px;padding:1px 5px}
+.next{margin:6px 0 0;padding:12px 14px;border-radius:12px;background:light-dark(#e6f2fa,#0d3047)}
+details{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+summary{cursor:pointer;font-weight:500;min-height:32px}
+.small{font-size:14px;color:var(--mute)}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-top:8px}
+.tip{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.tip h3{font-size:17px;margin:0 0 4px}
+.tip p{margin:0;color:var(--mute)}
+.toast{font-size:14px;color:#fff;min-height:1.2em}
+@media(prefers-reduced-motion:no-preference){.w1{animation:drift 9s ease-in-out infinite alternate}@keyframes drift{to{transform:translateX(-30px)}}}
+</style>
+</head>
+<body>
+<header class="sea">
+ <div class="wrap">
+  <h1>Portugal's beach cams, live in VLC</h1>
+  <p class="lead">Almost 200 live cameras along the coast, sorted north to south. Add one link to the free VLC player and you always get the latest list.</p>
+  <div class="linkcard">
+   <code id="link">https://raw.githubusercontent.com/sota1977/sota77/master/praias.m3u</code>
+   <button class="copy" data-copy="link" type="button">Copy link</button>
+  </div>
+  <p class="toast" id="toast" role="status" aria-live="polite"></p>
+ </div>
+ <svg class="waves" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+  <g class="w1"><path d="M0 70 C150 40 300 100 450 70 S750 40 900 70 S1150 100 1300 70 V120 H0Z" fill="#1572a8" opacity=".55"/></g>
+  <path d="M0 86 C200 60 350 110 600 84 S1000 60 1200 88 V120 H0Z" fill="#2a8fc8" opacity=".55"/>
+  <path d="M0 100 C220 86 420 118 640 100 S1020 86 1200 102 V120 H0Z" fill="var(--bg)"/>
+  <g transform="translate(1040 18)"><rect x="9" y="22" width="5" height="62" fill="#e9f6ff" opacity=".85"/><rect x="0" y="6" width="26" height="18" rx="4" fill="#ff6a1a"/><circle cx="19" cy="15" r="4.5" fill="#0b4f7c"/></g>
+ </svg>
+</header>
+
+<main class="band">
+ <div class="wrap">
+  <div class="tabs" role="tablist" aria-label="Your device">
+   <button class="tab" role="tab" id="t-iphone" aria-controls="iphone" type="button">iPhone / iPad</button>
+   <button class="tab" role="tab" id="t-android" aria-controls="android" type="button">Android</button>
+   <button class="tab" role="tab" id="t-mac" aria-controls="mac" type="button">Mac</button>
+   <button class="tab" role="tab" id="t-windows" aria-controls="windows" type="button">Windows</button>
+  </div>
+
+  <section class="panel" id="iphone" role="tabpanel" aria-labelledby="t-iphone">
+   <h2>iPhone and iPad</h2>
+   <p class="get">Install <a href="https://apps.apple.com/app/vlc-media-player/id650377962">VLC for Mobile</a> from the App Store (free).</p>
+   <ol class="steps">
+    <li>Copy the link at the top of this page.</li>
+    <li>Open VLC and tap the <b class="ui">Network</b> tab at the bottom.</li>
+    <li>Tap <b class="ui">Open Network Stream</b>, paste the link and tap <b class="ui">Open Network Stream</b> again.</li>
+    <li>The first camera starts. Open the playlist from the player to pick any beach.</li>
+   </ol>
+   <p class="next"><strong>Next time:</strong> the link is saved under <b class="ui">Open Network Stream</b>. Tap it and you get the latest list.</p>
+   <details>
+    <summary>Optional: a one-tap icon on your Home Screen</summary>
+    <ol class="steps" style="margin-top:12px">
+     <li>Open the <b class="ui">Shortcuts</b> app, tap <b class="ui">+</b> and add the action <b class="ui">Open URLs</b>.</li>
+     <li>Paste this as the URL:<br><code id="vlclink" style="display:block;margin:8px 0;font-size:13px;overflow-wrap:anywhere">vlc-x-callback://x-callback-url/stream?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsota1977%2Fsota77%2Fmaster%2Fpraias.m3u</code><button class="copy" data-copy="vlclink" type="button">Copy shortcut URL</button></li>
+     <li>Name it <b class="ui">Praias</b>, tap the share button and choose <b class="ui">Add to Home Screen</b>.</li>
+     <li>Tap the new icon. The first time, allow it to open VLC.</li>
+    </ol>
+    <p class="small">Tapping the shortcut inside the editor only edits it: run it from its tile or the Home Screen icon.</p>
+   </details>
+  </section>
+
+  <section class="panel" id="android" role="tabpanel" aria-labelledby="t-android" hidden>
+   <h2>Android</h2>
+   <p class="get">Install <a href="https://play.google.com/store/apps/details?id=org.videolan.vlc">VLC for Android</a> from Google Play (free).</p>
+   <ol class="steps">
+    <li>Copy the link at the top of this page.</li>
+    <li>Open VLC and tap <b class="ui">More</b> at the bottom right, then <b class="ui">New stream</b>. On some versions it's <b class="ui">Browse</b> › <b class="ui">Stream</b>.</li>
+    <li>Paste the link and tap the arrow (or <b class="ui">Enter</b>).</li>
+    <li>The first camera starts. Open the playlist from the player to pick any beach.</li>
+   </ol>
+   <p class="next"><strong>Next time:</strong> the link stays in the stream history on the same screen. Tap it and you get the latest list.</p>
+  </section>
+
+  <section class="panel" id="mac" role="tabpanel" aria-labelledby="t-mac" hidden>
+   <h2>Mac</h2>
+   <p class="get">Download VLC from <a href="https://www.videolan.org/vlc/">videolan.org</a> (free) and drag it to Applications.</p>
+   <ol class="steps">
+    <li>Copy the link at the top of this page.</li>
+    <li>In VLC choose <b class="ui">File</b> › <b class="ui">Open Network…</b> (<kbd>⌘</kbd> <kbd>N</kbd>).</li>
+    <li>Paste the link in the URL box and click <b class="ui">Open</b>.</li>
+    <li>To see all the beaches, open the playlist: <b class="ui">Window</b> › <b class="ui">Playlist</b>. Double-click a beach to watch it.</li>
+   </ol>
+   <p class="next"><strong>Next time:</strong> <b class="ui">File</b> › <b class="ui">Open Recent</b> and pick the link. It always loads the latest list.</p>
+  </section>
+
+  <section class="panel" id="windows" role="tabpanel" aria-labelledby="t-windows" hidden>
+   <h2>Windows</h2>
+   <p class="get">Download VLC from <a href="https://www.videolan.org/vlc/">videolan.org</a> (free) and install it.</p>
+   <ol class="steps">
+    <li>Copy the link at the top of this page.</li>
+    <li>In VLC choose <b class="ui">Media</b> › <b class="ui">Open Network Stream…</b> (<kbd>Ctrl</kbd> <kbd>N</kbd>).</li>
+    <li>Paste the link in the network URL box and click <b class="ui">Play</b>.</li>
+    <li>To see all the beaches, open the playlist: <b class="ui">View</b> › <b class="ui">Playlist</b> (<kbd>Ctrl</kbd> <kbd>L</kbd>). Double-click a beach to watch it.</li>
+   </ol>
+   <p class="next"><strong>Next time:</strong> <b class="ui">Media</b> › <b class="ui">Open Recent Media</b> and pick the link. It always loads the latest list.</p>
+  </section>
+
+  <h2 style="margin-top:36px">Good to know</h2>
+  <div class="tips">
+   <div class="tip"><h3>North to south</h3><p>Moledo first, then down the coast to Sagres, the Algarve west to east, Madeira, the Azores, river beaches and Lisbon.</p></div>
+   <div class="tip"><h3>Always up to date</h3><p>New or fixed cameras appear on their own the next time you open the link. Nothing to download again.</p></div>
+   <div class="tip"><h3>Some cams are off</h3><p>Cameras go offline for the winter or for repairs. If one doesn't load, just pick the next beach.</p></div>
+   <div class="tip"><h3>Use VLC</h3><p>Some cameras only play in VLC. Other players may show errors for them.</p></div>
+  </div>
+ </div>
+</main>
+
+<script>
+{
+  const tabs = [...document.querySelectorAll('.tab')];
+  const ids = tabs.map(t => t.getAttribute('aria-controls'));
+  const show = id => {
+    if (!ids.includes(id)) return;
+    tabs.forEach(t => {
+      const on = t.getAttribute('aria-controls') === id;
+      t.setAttribute('aria-selected', on);
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+  };
+  const guess = () => {
+    const ua = navigator.userAgent;
+    if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) return 'iphone';
+    if (/Android/.test(ua)) return 'android';
+    if (/Windows/.test(ua)) return 'windows';
+    if (/Macintosh/.test(ua)) return 'mac';
+    return 'iphone';
+  };
+  const fromHash = () => show(ids.includes(location.hash.slice(1)) ? location.hash.slice(1) : guess());
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => { const id = t.getAttribute('aria-controls'); show(id); try { history.replaceState(null, '', '#' + id); } catch (e) {} });
+    t.addEventListener('keydown', e => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      const n = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+      n.focus(); n.click();
+    });
+  });
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+
+  const toast = document.getElementById('toast');
+  document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', async () => {
+    const el = document.getElementById(b.dataset.copy);
+    const label = b.textContent;
+    try {
+      await navigator.clipboard.writeText(el.textContent.trim());
+      b.textContent = 'Copied';
+    } catch (e) {
+      const r = document.createRange(); r.selectNodeContents(el);
+      const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+      b.textContent = 'Selected — copy it';
+    }
+    if (b.dataset.copy === 'link') toast.textContent = 'Now open VLC and follow the steps below.';
+    setTimeout(() => { b.textContent = label; }, 2200);
+  }));
+}
+</script>
+</body>
+</html>
