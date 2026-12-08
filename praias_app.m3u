@@ -1,0 +1,880 @@
+#EXTM3U
+
+# Continente — Norte a Sul
+
+#EXTINF:-1 tvg-id="n/a",Moledo surftotal
+https://stream.surftotal.com/portugal/moledo/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Vila Praia de Ancora
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcvilapraiadeancora/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Vila Praia de Ancora surftotal
+https://stream.surftotal.com/portugal/ancora/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Viana do Castelo Afife Arda
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcafife/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Viana do Castelo surftotal
+https://stream.surftotal.com/portugal/feelviana/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Viana do Castelo Cabedelo
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bccabedeloviana/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Viana do Castelo Wakepark
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bccabedelocablepark/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Esposende Foz do Cávado
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcfarolesposende/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Esposende
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcesposende/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Ofir
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcofir/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Apulia
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcapulia/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Aguçadoura surftotal
+https://stream.surftotal.com/portugal/agucadoura/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Caxinas Macaco 17
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bccaxinas/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Azurara surftotal
+https://stream.surftotal.com/portugal/azurara/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia da Árvore Areal surftotal
+https://stream.surftotal.com/portugal/areal/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Cabo do Mundo surftotal
+https://stream.surftotal.com/portugal/cabodomundo/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Leça da Palmeira
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/lecadapalmeira/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Leça da Palmeira Aterro Panoramica
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcfarolleca/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Matosinhos
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/matosinhos/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Matosinhos surftotal
+https://stream.surftotal.com/portugal/matosinhos/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Porto Homem do Leme
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bchomemdoleme/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Porto Carneiro
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bccarneiro/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia Canide Norte Sul
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bccanidelo/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Espinho Vista Aérea surftotal
+https://stream.surftotal.com/portugal/casinoespinho/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Espinho
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/espinho/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Espinho surftotal
+https://stream.surftotal.com/portugal/espinho/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Espinho Silvade
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcsilvade/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Espinho Silvalde surftotal
+https://stream.surftotal.com/portugal/cagas/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Esmoriz
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/esmoriz/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Cortegaça Pontão surftotal
+https://stream.surftotal.com/portugal/cortegacapontaosurf/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Furadouro
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/furadouro/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia da Torreira
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/torreira/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",São Jacinto Barra
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcfarolbarra/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia da Barra
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/aveiro/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia da Barra Norte surftotal
+https://stream.surftotal.com/portugal/pauloferrao/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Costa Nova
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/costanova/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Vagueira Labrego
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bclabrego/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Vagueira Casablanca
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/vagueiracasablanca/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Vagueira Areão
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcareao/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia de Mira
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcmira/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia da Tocha
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bctocha/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Murtinheira
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcmurtinheira/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Figueira da Foz Buarcos
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcfigueiradois/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Figueira da Foz
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/figueiradafoz/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Figueira da Foz Cabedelo
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcfigueiracabeledo/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Figueira da Foz Cabedelo surftotal
+https://stream.surftotal.com/portugal/cabedelofigueira/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia Osso da Baleia
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/ossodabaleia/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia do Pedrogao
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/praiapedrogao/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia da Vieira
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcvieira/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia São Pedro de Moel
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcsaopedromoel/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia de Paredes de Vitoria
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcparedesvitoria/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia Pedra do Ouro
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcpraiaouro/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Nazaré Praia do Norte
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/canhaonazare/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Nazaré Praia do Norte panorâmica
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/nazareparadonorte/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Nazaré Forte S. Miguel Arcanjo
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcarcanjo3/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Nazaré Forte S. Miguel Arcanjo Baía
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcarcanjo1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Nazaré Forte S. Miguel Arcanjo Praia
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcarcanjopraia/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Nazaré Forte S. Miguel Arcanjo Panorâmica
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcarcanjo2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Nazaré Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-nazare/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Nazaré Praia da Vila
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/nazarepraiadavila/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Nazaré surftotal
+https://stream.surftotal.com/portugal/nazaresul/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Nazaré Porto de Abrigo
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcportodeabrigo/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",São Martinho do Porto
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcsaomartinho/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Foz do Arelho
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcfozdoarelho/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia do Rei Cortico
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcreicortico/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Almagreira Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-almagreira/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Baleal
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-baleal/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Peniche Baleal Panoramico
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcbalealgeral/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Baleal Cantinho da Baía Overview Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-baiaoverview/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Baleal Cantinho da Baía Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-baiacantinho/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",LAGIde Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-lagide/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Lagide
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bclagide/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Peniche Molhe Leste
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcmolheleste/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Molho Leste
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-molheleste/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Supertubos Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-supertubos/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Supertubos
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcsupertubos/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia da Consolação
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcconsolacao/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia da Areia Branca
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcareiabranca/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia de Santa Rita
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/vimeiro/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Santa Cruz Praia do Navio surftotal
+https://stream.surftotal.com/portugal/naviosantacruz/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Santa Cruz Norte Física
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcsantacruzcentro/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Santa Cruz
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/santacruz/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Santa Cruz Praia Azul
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcpraiaazul/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia da Calada
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/praiadacalada/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Sao Lourenco
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/saolourenco/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Ribeira De Ilhas
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcmafraribeira/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Ribeira d'Ilhas Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-ribeiradeilhas/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Ribeira d'Ilhas Close-Up Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-ribeiradeilhascloseup/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Ericeira / Ribeira d'Ilhas surftotal
+https://stream.surftotal.com/portugal/ericeira/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Ericeira Reef Pedra Branca
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/ericeiraspots/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Matadouro
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/matadouroskatepark/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Matadouro Boardriders Skatepark
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/matadouroskate/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia dos Pescadores
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcpescadores/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Ericeira Praia do Sul
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/praiadosulericeira/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Foz do Lizandro
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/fozdolizandro/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Ericeira Sao Julião
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcsaojuliao/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia do Magoito
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcmagoito/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia das Maçãs
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/praiadasmacas/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia Pequena
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcpraiapequena/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia Grande Norte
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/praiagrande/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia Grande Panorâmica surftotal
+https://stream.surftotal.com/portugal/praiagrandepanoramica/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia Grande Sul
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/praiagrande2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia da Adraga
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcadraga/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia do Guincho Norte
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/praiaguinchonorte/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia do Guincho Sul
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/praiaguinchosul/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia da Crismina
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/crismina/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Baía de Cascais
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/praiadospescadores/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia da Conceiçao e Duquesa
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/conceicao/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia das Moitas
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/moitas/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Tamariz
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/tamariz/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",São Joao do Estoril
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/saojoaodoestoril/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",São Pedro do Estoril
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcsaopedrofixa/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia das Avencas
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/praiadasavencas/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Bafureira
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcbafureirafixa/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Parede
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/parede/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Carcavelos
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/carcavelos/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Carcavelos Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-carcavelosov/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Carcavelos Surfline 2
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-carcavelos/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Carcavelos Reef Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-carcavelosreef/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Carcavelos surftotal
+https://stream.surftotal.com/portugal/carcavelossecret/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Carcavelos Calhau
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/carcavelos2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Carcavelos Calhau HD surftotal
+https://stream.surftotal.com/portugal/carcaveloscalhau/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia da Torre
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bctorre/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Santo Amaro
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/santoamaro/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Santo Amaro Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-santoamaro/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Paco de Arcos
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/parcos/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Paco de Arcos Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-pacodearcos/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Caxias
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/caxias/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Farol do Bugio Norte
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcbugio1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Cova do Vapor Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-covadovapor/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Caparica São João Cova do Vapor
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bccostasaojoao/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Caparica Praia do Norte
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/costacaparicasaojoao/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",S. Joao Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-saojoaocaparica/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Barbas Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-barbas/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Caparica overview
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-costadacaparicaoverview/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Caparica
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-costacaparica/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Caparica CDS Norte
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/costacaparicacds/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",CDS Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-cdscaparica/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Costa da Caparica CDS surftotal
+https://stream.surftotal.com/portugal/caparica/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Caparica CDS Sul
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/costacaparicabernard/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Caparica Tarquinho
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bctarquinho/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia Nova
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bccaparicanovapraia/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Caparica Nova Praia
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcbarracuda/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia do Castelo Surfline (Caparica)
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-castelo/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Caparica Sereia Morena
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcwaikiki/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia da Riviera
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/riviera/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia Cabana do Pescador
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bccabanadopescador/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Fonte da Telha Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-fontedatelha/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Fonte da Telha Front Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-fontedatelhafront/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Fonte da Telha
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/fontedatelha/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Fonte da Telha surftotal
+https://stream.surftotal.com/portugal/fontedatelha/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Fonte da Telha SUL
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcbambu/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Lagoa de Albufeira
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bclagoaalbufeira/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia do Meco
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcmeco/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Bicas
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcpraiadasbicas/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Sesimbra
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/sesimbra/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Portinho da Arrabida
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcportinho/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Albarquel
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcalbarquel/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Troia
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bctroia/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Comporta
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bccomporta/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia do Carvalhal
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/carvalhal/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Melides
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/melides/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Lagoa de Santo Andre
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcsantoandre/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",S. Torpes
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/saotorpes/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Vila Nova de Mil Fontes Farol
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcfarol/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Vila Nova de Mil Fontes FURNAS
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/furnasmar/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Almograve
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcalmograve/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Zambujeira
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/zambujeira/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Carvalhal
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bccarvalhalodemira/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Odeceixe
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcodeceixe/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Monte Clerigo
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcmonteclerigo/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Arrifana
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/arrifana/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Arrifana Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-arrifana/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Amoreira
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcamoreira/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Cordoama
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/cordoama/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia do Amado
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcamado/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Sagres Tonel Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-tonel/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Sagres
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcsagres/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Sagres Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-mareta/playlist.m3u8
+
+# Algarve — Oeste a Este
+
+#EXTINF:-1 tvg-id="n/a",Praia da Luz
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/luz/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Meia Praia
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/meiapraia/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Meia Praia Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-meiapraia/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Alvor
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/alvor/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Alvor Nascente
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcalvornascente/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia do Vau
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcvauportimao/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia da Rocha
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/praiadarocha/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia da Rocha Miradouro
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcmiradourorocha/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia da Rocha Marina
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcrochaportimao2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Ferragudo Praia Grande
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/ferragudo/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Carvoeiro
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/carvoeiro/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Sra da Rocha e Praia Nova
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcigreja/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Armacao de Pera
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/armacaodepera/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia da Gale Albufeira
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcgale/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia DO Peneco
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/praiadopeneco/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Vilamoura
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/vilamoura/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Vilamoura 2
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcloule1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Quarteira Oeste
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcloule2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Quarteira surftotal
+https://stream.surftotal.com/portugal/quarteira/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Quarteira Este
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcloule3/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Faro Oeste
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcfaropraia/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Faro
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcfaro/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Ilha do Farol Culatra
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcfarolfaro/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Fuzeta Vista Mar HD surftotal
+https://stream.surftotal.com/portugal/fuzeta2/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Alagoa Altura
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcalagoa/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Castro Marim Praia verde
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcpraiaverde/playlist.m3u8
+
+# Madeira e Porto Santo
+
+#EXTINF:-1 tvg-id="n/a",Jardim do Mar PONTA PEQUENA PAUL
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/madeirajardimdomar/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Jardim do Mar
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/jardimdomardois/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Madeira Paul do Mar
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcpauldomar2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Madeira Seixal
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcmadeiraseixal/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Madeira Fajã da Areia
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcfaja/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Madeira Maiata
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcmaiata/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Machico (Madeira) surftotal
+https://stream.surftotal.com/portugal/machico/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Porto Santo
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcportosanto/playlist.m3u8
+
+# Açores
+
+#EXTINF:-1 tvg-id="n/a",Açores Ribeira Grande Monte Verde
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcribeiragrande/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Açores Monte Verde Surfline
+#EXTVLCOPT:http-referrer=https://www.surfline.com/
+https://hls.cdn-surfline.com/ireland/pt-monteverde/playlist.m3u8
+
+# Praias fluviais, lagos e rios
+
+#EXTINF:-1 tvg-id="n/a",Praia daS ROCAS
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/praiadasrocas/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Praia Fluvial do Cabril
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bccabril/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Ferreira do Zêzere Lago Azul
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bclagoazul/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Ferreira do Zêzere Cable Park
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bccableferreira/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Ferreira do Zêzere Dornes
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcdornes/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Ski Clube Quinta Grande
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/bcquintagrande1/playlist.m3u8
+
+# Lisboa
+
+#EXTINF:-1 tvg-id="n/a",Lisboa Cais do Sodré
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/caisdosodre/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Lisboa Belém
+#EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
+https://video-auth1.iol.pt/beachcam/belem/playlist.m3u8
