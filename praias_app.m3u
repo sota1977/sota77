@@ -39,12 +39,18 @@ https://video-auth1.iol.pt/beachcam/bcesposende/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/bcofir/playlist.m3u8
 
+#EXTINF:-1 tvg-id="n/a",Ofir surftotal
+https://stream.surftotal.com/portugal/ofir/index.m3u8
+
 #EXTINF:-1 tvg-id="n/a",Apulia
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/bcapulia/playlist.m3u8
 
 #EXTINF:-1 tvg-id="n/a",Aguçadoura surftotal
 https://stream.surftotal.com/portugal/agucadoura/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Póvoa de Varzim surftotal
+https://stream.surftotal.com/portugal/ferrari/index.m3u8
 
 #EXTINF:-1 tvg-id="n/a",Caxinas Macaco 17
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
@@ -400,6 +406,9 @@ https://video-auth1.iol.pt/beachcam/bcadraga/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/praiaguinchonorte/playlist.m3u8
 
+#EXTINF:-1 tvg-id="n/a",Guincho Norte surftotal
+https://stream.surftotal.com/portugal/guinchonorte/index.m3u8
+
 #EXTINF:-1 tvg-id="n/a",Praia do Guincho Sul
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/praiaguinchosul/playlist.m3u8
@@ -443,6 +452,9 @@ https://video-auth1.iol.pt/beachcam/bcbafureirafixa/playlist.m3u8
 #EXTINF:-1 tvg-id="n/a",Parede
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
 https://video-auth1.iol.pt/beachcam/parede/playlist.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Parede surftotal
+https://stream.surftotal.com/portugal/parede/index.m3u8
 
 #EXTINF:-1 tvg-id="n/a",Carcavelos
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
@@ -534,8 +546,11 @@ https://video-auth1.iol.pt/beachcam/costacaparicacds/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://www.surfline.com/
 https://hls.cdn-surfline.com/ireland/pt-cdscaparica/playlist.m3u8
 
-#EXTINF:-1 tvg-id="n/a",Costa da Caparica CDS surftotal
+#EXTINF:-1 tvg-id="n/a",Costa da Caparica Marcelino surftotal
 https://stream.surftotal.com/portugal/caparica/index.m3u8
+
+#EXTINF:-1 tvg-id="n/a",Costa da Caparica CDS surftotal
+https://stream.surftotal.com/portugal/caparicacds/index.m3u8
 
 #EXTINF:-1 tvg-id="n/a",Caparica CDS Sul
 #EXTVLCOPT:http-referrer=https://beachcam.meo.pt/
