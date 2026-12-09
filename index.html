@@ -62,6 +62,23 @@ summary{cursor:pointer;font-weight:500;min-height:32px}
 .lang button{background:transparent;border:2px solid rgb(255 255 255/.55);color:#fff;border-radius:999px;min-height:36px;min-width:48px;padding:0 12px;font-weight:500}
 .lang button[aria-pressed=true]{background:#fff;border-color:#fff;color:#0b4f7c}
 .lang button:focus-visible{outline:3px solid #ffd2b8;outline-offset:2px}
+.favs{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 clamp(18px,3vw,28px);margin:0 0 24px}
+.favs>summary{font-size:19px;font-weight:700;padding:16px 0;min-height:44px;display:flex;align-items:center;gap:10px}
+.favs[open]>summary{border-bottom:1px solid var(--line)}
+.favcount{font-size:14px;font-weight:500;background:var(--acc);color:#fff;border-radius:999px;padding:1px 10px}
+.favcount:empty{display:none}
+.favbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}
+.favbar input{flex:1 1 220px;font:inherit;min-height:44px;padding:0 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.favbar button{min-height:44px;padding:0 16px;border-radius:10px;border:2px solid var(--line);background:transparent;color:var(--ink);font-weight:500}
+.favlist{max-height:420px;overflow:auto;margin:0 0 16px;padding-right:4px}
+.favlist h3{font-size:14px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);margin:14px 0 4px}
+.favlist label{display:flex;gap:10px;align-items:center;min-height:40px;padding:2px 4px;border-radius:8px;cursor:pointer}
+.favlist label:hover{background:light-dark(#f1e7d3,#0b1f2e)}
+.favlist input{width:20px;height:20px;accent-color:var(--acc);flex:none}
+.favlist [hidden]{display:none}
+.favnote{margin:-2px 0 16px;color:var(--mute);font-size:15px}
+.mine{font-size:14px;color:#ffd2b8;margin:8px 0 0}
+.mine[hidden]{display:none}
 @media(prefers-reduced-motion:no-preference){.w1{animation:drift 9s ease-in-out infinite alternate}@keyframes drift{to{transform:translateX(-30px)}}}
 </style>
 </head>
@@ -78,6 +95,7 @@ summary{cursor:pointer;font-weight:500;min-height:32px}
    <code id="link">https://raw.githubusercontent.com/sota1977/sota77/master/praias.m3u</code>
    <button class="copy" data-copy="link" type="button" data-en="Copy link">Copiar link</button>
   </div>
+  <p class="mine" id="mine" hidden></p>
   <p class="toast" id="toast" role="status" aria-live="polite"></p>
  </div>
  <svg class="waves" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
@@ -90,6 +108,16 @@ summary{cursor:pointer;font-weight:500;min-height:32px}
 
 <main class="band">
  <div class="wrap">
+  <details class="favs" id="favs">
+   <summary><span data-en="⭐ Favourites &lt;span class=&quot;small&quot;&gt;(optional)&lt;/span&gt;">⭐ Favoritas <span class="small">(opcional)</span></span><span class="favcount" id="favcount"></span></summary>
+   <div class="favbar">
+    <input id="favsearch" type="search" autocomplete="off" placeholder="Procurar praia" aria-label="Procurar praia">
+    <button type="button" id="favclear" data-en="Clear">Limpar</button>
+   </div>
+   <p class="favnote" data-en="Tick the cams you watch most. The link at the top becomes your own, with your favourites first in the list. Use that link in VLC instead of the normal one; if you already added the normal one, swap it.">Marca as câmaras que mais vês. O link lá em cima passa a ser só teu, com as favoritas no topo da lista. Usa esse link no VLC no lugar do normal; se já tinhas o normal, troca-o.</p>
+   <div class="favlist" id="favlist"><p class="small" data-en="Loading the list…">A carregar a lista…</p></div>
+  </details>
+
   <div class="tabs" role="tablist" aria-label="O teu dispositivo">
    <button class="tab" role="tab" id="t-iphone" aria-controls="iphone" type="button">iPhone / iPad</button>
    <button class="tab" role="tab" id="t-android" aria-controls="android" type="button">Android</button>
@@ -207,9 +235,11 @@ summary{cursor:pointer;font-weight:500;min-height:32px}
   /* Language: PT by default, EN on request; remembered per visitor */
   const T = {
     pt: { html: 'pt-PT', title: 'Câmaras de praia de Portugal no VLC', tabs: 'O teu dispositivo',
-          copied: 'Copiado', selected: 'Selecionado — copia-o', toast: 'Agora abre o VLC e segue os passos abaixo.' },
+          copied: 'Copiado', selected: 'Selecionado — copia-o', toast: 'Agora abre o VLC e segue os passos abaixo.',
+          search: 'Procurar praia', mine: n => `O teu link pessoal, com ${n} ${n === 1 ? 'favorita' : 'favoritas'} no topo.`, failed: 'Não foi possível carregar a lista. Tenta mais tarde.' },
     en: { html: 'en', title: 'Portugal Beach Cams in VLC', tabs: 'Your device',
-          copied: 'Copied', selected: 'Selected — copy it', toast: 'Now open VLC and follow the steps below.' }
+          copied: 'Copied', selected: 'Selected — copy it', toast: 'Now open VLC and follow the steps below.',
+          search: 'Search beach', mine: n => `Your personal link, with ${n} ${n === 1 ? 'favourite' : 'favourites'} first.`, failed: 'Could not load the list. Try again later.' }
   };
   let lang = 'pt';
   const langBtns = [...document.querySelectorAll('[data-lang]')];
@@ -224,11 +254,59 @@ summary{cursor:pointer;font-weight:500;min-height:32px}
     });
     langBtns.forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
     toast.textContent = '';
+    if (window.__favApply) window.__favApply();
   };
   langBtns.forEach(b => b.addEventListener('click', () => { setLang(b.dataset.lang); try { localStorage.setItem('praias-lang', lang); } catch (e) {} }));
   let saved = null; try { saved = localStorage.getItem('praias-lang'); } catch (e) {}
   const q = new URLSearchParams(location.search).get('lang');
   setLang(q || saved || (/^pt/i.test(navigator.language || '') ? 'pt' : 'en'));
+
+  /* Favourites: tick cams, the links on the page become a personal playlist with those first */
+  const LIST = 'https://raw.githubusercontent.com/sota1977/sota77/master/praias.m3u';
+  const RELAY = 'https://praias.praiascams.workers.dev';
+  const key = n => n.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  let favs = []; try { favs = JSON.parse(localStorage.getItem('praias-favs') || '[]'); } catch (e) {}
+  let order = [];
+  const favUrl = () => {
+    const k = order.length ? order.filter(x => favs.includes(x)) : favs;
+    return k.length ? `${RELAY}/f/${k.join(',')}/praias.m3u` : LIST;
+  };
+  const apply = () => {
+    const u = favUrl(), n = u === LIST ? 0 : favs.length;
+    document.getElementById('link').textContent = u;
+    const sc = document.getElementById('vlclink'); if (sc) sc.textContent = 'vlc-x-callback://x-callback-url/stream?url=' + encodeURIComponent(u);
+    const mine = document.getElementById('mine'); mine.hidden = !n; mine.textContent = n ? T[lang].mine(n) : '';
+    document.getElementById('favcount').textContent = n ? n : '';
+    const fs = document.getElementById('favsearch'); fs.placeholder = T[lang].search; fs.setAttribute('aria-label', T[lang].search);
+  };
+  window.__favApply = apply;
+  const save = () => { try { localStorage.setItem('praias-favs', JSON.stringify(favs)); } catch (e) {} apply(); };
+  const listEl = document.getElementById('favlist');
+  const render = text => {
+    listEl.innerHTML = ''; order = [];
+    let group = null;
+    for (const l of text.replace(/\r/g, '').split('\n')) {
+      if (/^# /.test(l)) { group = document.createElement('div'); const h = document.createElement('h3'); h.textContent = l.slice(2); group.append(h); listEl.append(group); continue; }
+      if (!l.startsWith('#EXTINF')) continue;
+      const name = l.slice(l.indexOf(',') + 1).trim(), k = key(name); order.push(k);
+      const lab = document.createElement('label'); const cb = document.createElement('input');
+      cb.type = 'checkbox'; cb.value = k; cb.checked = favs.includes(k);
+      cb.addEventListener('change', () => { favs = cb.checked ? [...new Set([...favs, k])] : favs.filter(x => x !== k); save(); });
+      lab.append(cb, document.createTextNode(name)); lab.dataset.k = k + ' ' + key(group ? group.firstChild.textContent : '');
+      (group || listEl).append(lab);
+    }
+    favs = favs.filter(k => order.includes(k)); save();
+  };
+  fetch(LIST, { cache: 'no-cache' }).then(r => r.ok ? r.text() : Promise.reject()).then(render)
+    .catch(() => { listEl.innerHTML = ''; const p = document.createElement('p'); p.className = 'small'; p.textContent = T[lang].failed; listEl.append(p); });
+  document.getElementById('favsearch').addEventListener('input', e => {
+    const q = key(e.target.value);
+    listEl.querySelectorAll('label').forEach(l => { l.hidden = q && !l.dataset.k.includes(q); });
+    listEl.querySelectorAll('div').forEach(g => { g.hidden = q && !g.querySelector('label:not([hidden])'); });
+  });
+  document.getElementById('favclear').addEventListener('click', () => { favs = []; listEl.querySelectorAll('input').forEach(c => { c.checked = false; }); save(); });
+  if (favs.length) document.getElementById('favs').open = false;
+  apply();
   document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', async () => {
     const el = document.getElementById(b.dataset.copy);
     const label = b.textContent;
