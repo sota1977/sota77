@@ -58,17 +58,25 @@ summary{cursor:pointer;font-weight:500;min-height:32px}
 .tip h3{font-size:17px;margin:0 0 4px}
 .tip p{margin:0;color:var(--mute)}
 .toast{font-size:14px;color:#fff;min-height:1.2em}
+.lang{display:flex;gap:6px;justify-content:flex-end;margin:0 0 10px}
+.lang button{background:transparent;border:2px solid rgb(255 255 255/.55);color:#fff;border-radius:999px;min-height:36px;min-width:48px;padding:0 12px;font-weight:500}
+.lang button[aria-pressed=true]{background:#fff;border-color:#fff;color:#0b4f7c}
+.lang button:focus-visible{outline:3px solid #ffd2b8;outline-offset:2px}
 @media(prefers-reduced-motion:no-preference){.w1{animation:drift 9s ease-in-out infinite alternate}@keyframes drift{to{transform:translateX(-30px)}}}
 </style>
 </head>
 <body>
 <header class="sea">
  <div class="wrap">
-  <h1>Câmaras de praia de Portugal, em direto no VLC</h1>
-  <p class="lead">Mais de 220 câmaras em direto ao longo da costa, de norte a sul. Junta um único link ao VLC, que é gratuito, e tens sempre a lista mais recente.</p>
+  <div class="lang" role="group" aria-label="Idioma / Language">
+   <button type="button" data-lang="pt" aria-pressed="true" lang="pt-PT">PT</button>
+   <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+  </div>
+  <h1 data-en="Portugal&#x27;s beach cams, live in VLC">Câmaras de praia de Portugal, em direto no VLC</h1>
+  <p class="lead" data-en="Over 220 live cameras along the coast, sorted north to south. Add one link to the free VLC player and you always get the latest list.">Mais de 220 câmaras em direto ao longo da costa, de norte a sul. Junta um único link ao VLC, que é gratuito, e tens sempre a lista mais recente.</p>
   <div class="linkcard">
    <code id="link">https://raw.githubusercontent.com/sota1977/sota77/master/praias.m3u</code>
-   <button class="copy" data-copy="link" type="button">Copiar link</button>
+   <button class="copy" data-copy="link" type="button" data-en="Copy link">Copiar link</button>
   </div>
   <p class="toast" id="toast" role="status" aria-live="polite"></p>
  </div>
@@ -90,73 +98,73 @@ summary{cursor:pointer;font-weight:500;min-height:32px}
   </div>
 
   <section class="panel" id="iphone" role="tabpanel" aria-labelledby="t-iphone">
-   <h2>iPhone e iPad</h2>
-   <p class="get">Instala o <a href="https://apps.apple.com/app/vlc-media-player/id650377962">VLC for Mobile</a> a partir da App Store (gratuito).</p>
+   <h2 data-en="iPhone and iPad">iPhone e iPad</h2>
+   <p class="get" data-en="Install &lt;a href=&quot;https://apps.apple.com/app/vlc-media-player/id650377962&quot;&gt;VLC for Mobile&lt;/a&gt; from the App Store (free).">Instala o <a href="https://apps.apple.com/app/vlc-media-player/id650377962">VLC for Mobile</a> a partir da App Store (gratuito).</p>
    <ol class="steps">
-    <li>Copia o link no topo desta página.</li>
-    <li>Abre o VLC e toca no separador <b class="ui">Rede</b> em baixo.</li>
-    <li>Toca em <b class="ui">Abrir transmissão de rede</b>, cola o link e toca de novo em <b class="ui">Abrir transmissão de rede</b>.</li>
-    <li>Arranca a primeira câmara. Abre a lista de reprodução no leitor para escolher qualquer praia.</li>
+    <li data-en="Copy the link at the top of this page.">Copia o link no topo desta página.</li>
+    <li data-en="Open VLC and tap the &lt;b class=&quot;ui&quot;&gt;Network&lt;/b&gt; tab at the bottom.">Abre o VLC e toca no separador <b class="ui">Rede</b> em baixo.</li>
+    <li data-en="Tap &lt;b class=&quot;ui&quot;&gt;Open Network Stream&lt;/b&gt;, paste the link and tap &lt;b class=&quot;ui&quot;&gt;Open Network Stream&lt;/b&gt; again.">Toca em <b class="ui">Abrir transmissão de rede</b>, cola o link e toca de novo em <b class="ui">Abrir transmissão de rede</b>.</li>
+    <li data-en="The first camera starts. Open the playlist from the player to pick any beach.">Arranca a primeira câmara. Abre a lista de reprodução no leitor para escolher qualquer praia.</li>
    </ol>
-   <p class="next"><strong>Da próxima vez:</strong> o link fica guardado em <b class="ui">Abrir transmissão de rede</b>. Toca nele e tens a lista mais recente.</p>
-   <h3 class="sub">Põe um ícone Praias no ecrã principal</h3>
-   <p class="small" style="margin:0 0 14px">Um toque abre o VLC com a lista mais recente. Usa a app Atalhos, que já vem no iPhone.</p>
+   <p class="next" data-en="&lt;strong&gt;Next time:&lt;/strong&gt; the link is saved under &lt;b class=&quot;ui&quot;&gt;Open Network Stream&lt;/b&gt;. Tap it and you get the latest list."><strong>Da próxima vez:</strong> o link fica guardado em <b class="ui">Abrir transmissão de rede</b>. Toca nele e tens a lista mais recente.</p>
+   <h3 class="sub" data-en="Add a one-tap Praias icon to your Home Screen">Põe um ícone Praias no ecrã principal</h3>
+   <p class="small" style="margin:0 0 14px" data-en="One tap opens VLC with the latest list. It uses the Shortcuts app, which comes with your iPhone.">Um toque abre o VLC com a lista mais recente. Usa a app Atalhos, que já vem no iPhone.</p>
    <ol class="steps">
-    <li>Copia o link do atalho:<br><code id="vlclink" class="sc">vlc-x-callback://x-callback-url/stream?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsota1977%2Fsota77%2Fmaster%2Fpraias.m3u</code><button class="copy" data-copy="vlclink" type="button">Copiar link do atalho</button></li>
-    <li>Abre a app <b class="ui">Atalhos</b> e toca em <b class="ui">+</b> no canto superior direito.</li>
-    <li>Toca em <b class="ui">Pesquisar ações</b>, escreve <b class="ui">Abrir URL</b> e toca nessa ação.</li>
-    <li>Toca na palavra azul <b class="ui">URL</b> na ação e cola o link do atalho.</li>
-    <li>Toca no nome no topo (<b class="ui">Abrir URL</b> ou <b class="ui">Novo atalho</b>), escolhe <b class="ui">Mudar o nome</b> e escreve <b class="ui">Praias</b>. Aí também podes escolher um ícone e uma cor.</li>
-    <li>No mesmo menu, toca em <b class="ui">Adicionar ao ecrã principal</b> e depois em <b class="ui">Adicionar</b>. Por fim, toca em <b class="ui">OK</b>.</li>
-    <li>Toca no novo ícone <b class="ui">Praias</b> no ecrã principal. Da primeira vez, toca em <b class="ui">Permitir</b> (ou <b class="ui">Permitir sempre</b>) para poder abrir o VLC.</li>
+    <li data-en="Copy the shortcut link:&lt;br&gt;&lt;code id=&quot;vlclink&quot; class=&quot;sc&quot;&gt;vlc-x-callback://x-callback-url/stream?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsota1977%2Fsota77%2Fmaster%2Fpraias.m3u&lt;/code&gt;&lt;button class=&quot;copy&quot; data-copy=&quot;vlclink&quot; type=&quot;button&quot;&gt;Copy shortcut link&lt;/button&gt;">Copia o link do atalho:<br><code id="vlclink" class="sc">vlc-x-callback://x-callback-url/stream?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsota1977%2Fsota77%2Fmaster%2Fpraias.m3u</code><button class="copy" data-copy="vlclink" type="button">Copiar link do atalho</button></li>
+    <li data-en="Open the &lt;b class=&quot;ui&quot;&gt;Shortcuts&lt;/b&gt; app and tap &lt;b class=&quot;ui&quot;&gt;+&lt;/b&gt; at the top right.">Abre a app <b class="ui">Atalhos</b> e toca em <b class="ui">+</b> no canto superior direito.</li>
+    <li data-en="Tap &lt;b class=&quot;ui&quot;&gt;Search Actions&lt;/b&gt;, type &lt;b class=&quot;ui&quot;&gt;Open URLs&lt;/b&gt; and tap it.">Toca em <b class="ui">Pesquisar ações</b>, escreve <b class="ui">Abrir URL</b> e toca nessa ação.</li>
+    <li data-en="Tap the blue &lt;b class=&quot;ui&quot;&gt;URL&lt;/b&gt; word in the action and paste the shortcut link.">Toca na palavra azul <b class="ui">URL</b> na ação e cola o link do atalho.</li>
+    <li data-en="Tap the name at the top (&lt;b class=&quot;ui&quot;&gt;Open URLs&lt;/b&gt; or &lt;b class=&quot;ui&quot;&gt;New Shortcut&lt;/b&gt;), choose &lt;b class=&quot;ui&quot;&gt;Rename&lt;/b&gt; and type &lt;b class=&quot;ui&quot;&gt;Praias&lt;/b&gt;. You can pick an icon and colour there too.">Toca no nome no topo (<b class="ui">Abrir URL</b> ou <b class="ui">Novo atalho</b>), escolhe <b class="ui">Mudar o nome</b> e escreve <b class="ui">Praias</b>. Aí também podes escolher um ícone e uma cor.</li>
+    <li data-en="In the same menu, tap &lt;b class=&quot;ui&quot;&gt;Add to Home Screen&lt;/b&gt;, then &lt;b class=&quot;ui&quot;&gt;Add&lt;/b&gt;. Then tap &lt;b class=&quot;ui&quot;&gt;Done&lt;/b&gt;.">No mesmo menu, toca em <b class="ui">Adicionar ao ecrã principal</b> e depois em <b class="ui">Adicionar</b>. Por fim, toca em <b class="ui">OK</b>.</li>
+    <li data-en="Tap the new &lt;b class=&quot;ui&quot;&gt;Praias&lt;/b&gt; icon on your Home Screen. The first time, tap &lt;b class=&quot;ui&quot;&gt;Allow&lt;/b&gt; (or &lt;b class=&quot;ui&quot;&gt;Always Allow&lt;/b&gt;) so it can open VLC.">Toca no novo ícone <b class="ui">Praias</b> no ecrã principal. Da primeira vez, toca em <b class="ui">Permitir</b> (ou <b class="ui">Permitir sempre</b>) para poder abrir o VLC.</li>
    </ol>
-   <p class="small">Se tocares no atalho enquanto o estás a editar, só abre o editor. Usa o ícone no ecrã principal ou toca no bloco do atalho na app Atalhos.</p>
+   <p class="small" data-en="Tapping the shortcut while you&#x27;re editing it only opens the editor. Run it from the Home Screen icon or by tapping its tile in Shortcuts.">Se tocares no atalho enquanto o estás a editar, só abre o editor. Usa o ícone no ecrã principal ou toca no bloco do atalho na app Atalhos.</p>
   </section>
 
   <section class="panel" id="android" role="tabpanel" aria-labelledby="t-android" hidden>
    <h2>Android</h2>
-   <p class="get">Instala o <a href="https://play.google.com/store/apps/details?id=org.videolan.vlc">VLC for Android</a> a partir do Google Play (gratuito).</p>
+   <p class="get" data-en="Install &lt;a href=&quot;https://play.google.com/store/apps/details?id=org.videolan.vlc&quot;&gt;VLC for Android&lt;/a&gt; from Google Play (free).">Instala o <a href="https://play.google.com/store/apps/details?id=org.videolan.vlc">VLC for Android</a> a partir do Google Play (gratuito).</p>
    <ol class="steps">
-    <li>Copia o link no topo desta página.</li>
-    <li>Abre o VLC e toca em <b class="ui">Mais</b> no canto inferior direito e depois em <b class="ui">Nova transmissão</b>. Nalgumas versões é <b class="ui">Navegar</b> › <b class="ui">Transmissão</b>.</li>
-    <li>Cola o link e toca na seta (ou em <b class="ui">Enter</b>).</li>
-    <li>Arranca a primeira câmara. Abre a lista de reprodução no leitor para escolher qualquer praia.</li>
+    <li data-en="Copy the link at the top of this page.">Copia o link no topo desta página.</li>
+    <li data-en="Open VLC and tap &lt;b class=&quot;ui&quot;&gt;More&lt;/b&gt; at the bottom right, then &lt;b class=&quot;ui&quot;&gt;New stream&lt;/b&gt;. On some versions it&#x27;s &lt;b class=&quot;ui&quot;&gt;Browse&lt;/b&gt; › &lt;b class=&quot;ui&quot;&gt;Stream&lt;/b&gt;.">Abre o VLC e toca em <b class="ui">Mais</b> no canto inferior direito e depois em <b class="ui">Nova transmissão</b>. Nalgumas versões é <b class="ui">Navegar</b> › <b class="ui">Transmissão</b>.</li>
+    <li data-en="Paste the link and tap the arrow (or &lt;b class=&quot;ui&quot;&gt;Enter&lt;/b&gt;).">Cola o link e toca na seta (ou em <b class="ui">Enter</b>).</li>
+    <li data-en="The first camera starts. Open the playlist from the player to pick any beach.">Arranca a primeira câmara. Abre a lista de reprodução no leitor para escolher qualquer praia.</li>
    </ol>
-   <p class="next"><strong>Da próxima vez:</strong> o link fica no histórico de transmissões, no mesmo ecrã. Toca nele e tens a lista mais recente.</p>
-   <p class="next"><strong>Condições do mar:</strong> o VLC para Android não as liga sozinho. Com uma câmara a dar, toca no ecrã, toca no ícone do balão de fala e escolhe a legenda <b class="ui">Condições</b>.</p>
+   <p class="next" data-en="&lt;strong&gt;Next time:&lt;/strong&gt; the link stays in the stream history on the same screen. Tap it and you get the latest list."><strong>Da próxima vez:</strong> o link fica no histórico de transmissões, no mesmo ecrã. Toca nele e tens a lista mais recente.</p>
+   <p class="next" data-en="&lt;strong&gt;Beach conditions:&lt;/strong&gt; VLC for Android doesn&#x27;t turn them on by itself. While a cam is playing, tap the screen, tap the speech-bubble icon and choose the &lt;b class=&quot;ui&quot;&gt;Condições&lt;/b&gt; subtitle track."><strong>Condições do mar:</strong> o VLC para Android não as liga sozinho. Com uma câmara a dar, toca no ecrã, toca no ícone do balão de fala e escolhe a legenda <b class="ui">Condições</b>.</p>
   </section>
 
   <section class="panel" id="mac" role="tabpanel" aria-labelledby="t-mac" hidden>
    <h2>Mac</h2>
-   <p class="get">Descarrega o VLC em <a href="https://www.videolan.org/vlc/">videolan.org</a> (gratuito) e arrasta-o para Aplicações.</p>
+   <p class="get" data-en="Download VLC from &lt;a href=&quot;https://www.videolan.org/vlc/&quot;&gt;videolan.org&lt;/a&gt; (free) and drag it to Applications.">Descarrega o VLC em <a href="https://www.videolan.org/vlc/">videolan.org</a> (gratuito) e arrasta-o para Aplicações.</p>
    <ol class="steps">
-    <li>Copia o link no topo desta página.</li>
-    <li>No VLC escolhe <b class="ui">Ficheiro</b> › <b class="ui">Abrir rede…</b> (<kbd>⌘</kbd> <kbd>N</kbd>).</li>
-    <li>Cola o link na caixa do URL e clica em <b class="ui">Abrir</b>.</li>
-    <li>Para veres todas as praias, abre a lista de reprodução: <b class="ui">Janela</b> › <b class="ui">Lista de reprodução</b>. Faz duplo clique numa praia para a veres.</li>
+    <li data-en="Copy the link at the top of this page.">Copia o link no topo desta página.</li>
+    <li data-en="In VLC choose &lt;b class=&quot;ui&quot;&gt;File&lt;/b&gt; › &lt;b class=&quot;ui&quot;&gt;Open Network…&lt;/b&gt; (&lt;kbd&gt;⌘&lt;/kbd&gt; &lt;kbd&gt;N&lt;/kbd&gt;).">No VLC escolhe <b class="ui">Ficheiro</b> › <b class="ui">Abrir rede…</b> (<kbd>⌘</kbd> <kbd>N</kbd>).</li>
+    <li data-en="Paste the link in the URL box and click &lt;b class=&quot;ui&quot;&gt;Open&lt;/b&gt;.">Cola o link na caixa do URL e clica em <b class="ui">Abrir</b>.</li>
+    <li data-en="To see all the beaches, open the playlist: &lt;b class=&quot;ui&quot;&gt;Window&lt;/b&gt; › &lt;b class=&quot;ui&quot;&gt;Playlist&lt;/b&gt;. Double-click a beach to watch it.">Para veres todas as praias, abre a lista de reprodução: <b class="ui">Janela</b> › <b class="ui">Lista de reprodução</b>. Faz duplo clique numa praia para a veres.</li>
    </ol>
-   <p class="next"><strong>Da próxima vez:</strong> <b class="ui">Ficheiro</b> › <b class="ui">Abrir recente</b> e escolhe o link. Carrega sempre a lista mais recente.</p>
+   <p class="next" data-en="&lt;strong&gt;Next time:&lt;/strong&gt; &lt;b class=&quot;ui&quot;&gt;File&lt;/b&gt; › &lt;b class=&quot;ui&quot;&gt;Open Recent&lt;/b&gt; and pick the link. It always loads the latest list."><strong>Da próxima vez:</strong> <b class="ui">Ficheiro</b> › <b class="ui">Abrir recente</b> e escolhe o link. Carrega sempre a lista mais recente.</p>
   </section>
 
   <section class="panel" id="windows" role="tabpanel" aria-labelledby="t-windows" hidden>
    <h2>Windows</h2>
-   <p class="get">Descarrega o VLC em <a href="https://www.videolan.org/vlc/">videolan.org</a> (gratuito) e instala-o.</p>
+   <p class="get" data-en="Download VLC from &lt;a href=&quot;https://www.videolan.org/vlc/&quot;&gt;videolan.org&lt;/a&gt; (free) and install it.">Descarrega o VLC em <a href="https://www.videolan.org/vlc/">videolan.org</a> (gratuito) e instala-o.</p>
    <ol class="steps">
-    <li>Copia o link no topo desta página.</li>
-    <li>No VLC escolhe <b class="ui">Multimédia</b> › <b class="ui">Abrir transmissão de rede…</b> (<kbd>Ctrl</kbd> <kbd>N</kbd>).</li>
-    <li>Cola o link na caixa do URL de rede e clica em <b class="ui">Reproduzir</b>.</li>
-    <li>Para veres todas as praias, abre a lista de reprodução: <b class="ui">Ver</b> › <b class="ui">Lista de reprodução</b> (<kbd>Ctrl</kbd> <kbd>L</kbd>). Faz duplo clique numa praia para a veres.</li>
+    <li data-en="Copy the link at the top of this page.">Copia o link no topo desta página.</li>
+    <li data-en="In VLC choose &lt;b class=&quot;ui&quot;&gt;Media&lt;/b&gt; › &lt;b class=&quot;ui&quot;&gt;Open Network Stream…&lt;/b&gt; (&lt;kbd&gt;Ctrl&lt;/kbd&gt; &lt;kbd&gt;N&lt;/kbd&gt;).">No VLC escolhe <b class="ui">Multimédia</b> › <b class="ui">Abrir transmissão de rede…</b> (<kbd>Ctrl</kbd> <kbd>N</kbd>).</li>
+    <li data-en="Paste the link in the network URL box and click &lt;b class=&quot;ui&quot;&gt;Play&lt;/b&gt;.">Cola o link na caixa do URL de rede e clica em <b class="ui">Reproduzir</b>.</li>
+    <li data-en="To see all the beaches, open the playlist: &lt;b class=&quot;ui&quot;&gt;View&lt;/b&gt; › &lt;b class=&quot;ui&quot;&gt;Playlist&lt;/b&gt; (&lt;kbd&gt;Ctrl&lt;/kbd&gt; &lt;kbd&gt;L&lt;/kbd&gt;). Double-click a beach to watch it.">Para veres todas as praias, abre a lista de reprodução: <b class="ui">Ver</b> › <b class="ui">Lista de reprodução</b> (<kbd>Ctrl</kbd> <kbd>L</kbd>). Faz duplo clique numa praia para a veres.</li>
    </ol>
-   <p class="next"><strong>Da próxima vez:</strong> <b class="ui">Multimédia</b> › <b class="ui">Abrir multimédia recente</b> e escolhe o link. Carrega sempre a lista mais recente.</p>
+   <p class="next" data-en="&lt;strong&gt;Next time:&lt;/strong&gt; &lt;b class=&quot;ui&quot;&gt;Media&lt;/b&gt; › &lt;b class=&quot;ui&quot;&gt;Open Recent Media&lt;/b&gt; and pick the link. It always loads the latest list."><strong>Da próxima vez:</strong> <b class="ui">Multimédia</b> › <b class="ui">Abrir multimédia recente</b> e escolhe o link. Carrega sempre a lista mais recente.</p>
   </section>
 
-  <h2 style="margin-top:36px">Bom saber</h2>
+  <h2 style="margin-top:36px" data-en="Good to know">Bom saber</h2>
   <div class="tips">
-   <div class="tip"><h3>De norte a sul</h3><p>Primeiro Moledo, depois pela costa abaixo até Sagres, o Algarve de oeste para leste, a Madeira, os Açores, as praias fluviais e Lisboa.</p></div>
-   <div class="tip"><h3>Sempre atualizada</h3><p>Câmaras novas ou reparadas aparecem sozinhas da próxima vez que abrires o link. Não precisas de descarregar nada de novo.</p></div>
-   <div class="tip"><h3>Algumas câmaras estão desligadas</h3><p>As câmaras desligam-se no inverno ou para reparações. Se uma não carregar, escolhe a praia seguinte.</p></div>
-   <div class="tip"><h3>Condições do mar</h3><p>A maioria das câmaras mostra as marés do dia, a altura, o período e a direção das ondas e o vento, poucos segundos depois de arrancar. Se o VLC não as mostrar, escolhe a legenda <b class="ui">Condições</b> no leitor.</p></div>
-   <div class="tip"><h3>Usa o VLC</h3><p>Algumas câmaras só funcionam no VLC. Noutros leitores podem dar erro.</p></div>
+   <div class="tip" data-en="&lt;h3&gt;North to south&lt;/h3&gt;&lt;p&gt;Moledo first, then down the coast to Sagres, the Algarve west to east, Madeira, the Azores, river beaches and Lisbon.&lt;/p&gt;"><h3>De norte a sul</h3><p>Primeiro Moledo, depois pela costa abaixo até Sagres, o Algarve de oeste para leste, a Madeira, os Açores, as praias fluviais e Lisboa.</p></div>
+   <div class="tip" data-en="&lt;h3&gt;Always up to date&lt;/h3&gt;&lt;p&gt;New or fixed cameras appear on their own the next time you open the link. Nothing to download again.&lt;/p&gt;"><h3>Sempre atualizada</h3><p>Câmaras novas ou reparadas aparecem sozinhas da próxima vez que abrires o link. Não precisas de descarregar nada de novo.</p></div>
+   <div class="tip" data-en="&lt;h3&gt;Some cams are off&lt;/h3&gt;&lt;p&gt;Cameras go offline for the winter or for repairs. If one doesn&#x27;t load, just pick the next beach.&lt;/p&gt;"><h3>Algumas câmaras estão desligadas</h3><p>As câmaras desligam-se no inverno ou para reparações. Se uma não carregar, escolhe a praia seguinte.</p></div>
+   <div class="tip" data-en="&lt;h3&gt;Beach conditions&lt;/h3&gt;&lt;p&gt;Most cams show today&#x27;s tides, wave height, period and direction, and the wind, a few seconds after they start. If VLC doesn&#x27;t show them, choose the &lt;b class=&quot;ui&quot;&gt;Condições&lt;/b&gt; subtitle track in the player.&lt;/p&gt;"><h3>Condições do mar</h3><p>A maioria das câmaras mostra as marés do dia, a altura, o período e a direção das ondas e o vento, poucos segundos depois de arrancar. Se o VLC não as mostrar, escolhe a legenda <b class="ui">Condições</b> no leitor.</p></div>
+   <div class="tip" data-en="&lt;h3&gt;Use VLC&lt;/h3&gt;&lt;p&gt;Some cameras only play in VLC. Other players may show errors for them.&lt;/p&gt;"><h3>Usa o VLC</h3><p>Algumas câmaras só funcionam no VLC. Noutros leitores podem dar erro.</p></div>
   </div>
  </div>
 </main>
@@ -195,18 +203,44 @@ summary{cursor:pointer;font-weight:500;min-height:32px}
   fromHash();
 
   const toast = document.getElementById('toast');
+
+  /* Language: PT by default, EN on request; remembered per visitor */
+  const T = {
+    pt: { html: 'pt-PT', title: 'Câmaras de praia de Portugal no VLC', tabs: 'O teu dispositivo',
+          copied: 'Copiado', selected: 'Selecionado — copia-o', toast: 'Agora abre o VLC e segue os passos abaixo.' },
+    en: { html: 'en', title: 'Portugal Beach Cams in VLC', tabs: 'Your device',
+          copied: 'Copied', selected: 'Selected — copy it', toast: 'Now open VLC and follow the steps below.' }
+  };
+  let lang = 'pt';
+  const langBtns = [...document.querySelectorAll('[data-lang]')];
+  const setLang = l => {
+    lang = T[l] ? l : 'pt';
+    document.documentElement.lang = T[lang].html;
+    document.title = T[lang].title;
+    document.querySelector('.tabs').setAttribute('aria-label', T[lang].tabs);
+    document.querySelectorAll('[data-en]').forEach(el => {
+      if (el.dataset.pt === undefined) el.dataset.pt = el.innerHTML;
+      el.innerHTML = lang === 'en' ? el.dataset.en : el.dataset.pt;
+    });
+    langBtns.forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
+    toast.textContent = '';
+  };
+  langBtns.forEach(b => b.addEventListener('click', () => { setLang(b.dataset.lang); try { localStorage.setItem('praias-lang', lang); } catch (e) {} }));
+  let saved = null; try { saved = localStorage.getItem('praias-lang'); } catch (e) {}
+  const q = new URLSearchParams(location.search).get('lang');
+  setLang(q || saved || (/^pt/i.test(navigator.language || '') ? 'pt' : 'en'));
   document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', async () => {
     const el = document.getElementById(b.dataset.copy);
     const label = b.textContent;
     try {
       await navigator.clipboard.writeText(el.textContent.trim());
-      b.textContent = 'Copiado';
+      b.textContent = T[lang].copied;
     } catch (e) {
       const r = document.createRange(); r.selectNodeContents(el);
       const s = getSelection(); s.removeAllRanges(); s.addRange(r);
-      b.textContent = 'Selecionado — copia-o';
+      b.textContent = T[lang].selected;
     }
-    if (b.dataset.copy === 'link') toast.textContent = 'Agora abre o VLC e segue os passos abaixo.';
+    if (b.dataset.copy === 'link') toast.textContent = T[lang].toast;
     setTimeout(() => { b.textContent = label; }, 2200);
   }));
 }
