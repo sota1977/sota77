@@ -92,7 +92,7 @@ summary{cursor:pointer;font-weight:500;min-height:32px}
   <h1 data-en="Portugal&#x27;s beach cams, live in VLC">Câmaras de praia de Portugal, em direto no VLC</h1>
   <p class="lead" data-en="Over 220 live cameras along the coast, sorted north to south. Add one link to the free VLC player and you always get the latest list.">Mais de 220 câmaras em direto ao longo da costa, de norte a sul. Junta um único link ao VLC, que é gratuito, e tens sempre a lista mais recente.</p>
   <div class="linkcard">
-   <code id="link">https://raw.githubusercontent.com/sota1977/sota77/master/praias.m3u</code>
+   <code id="link">https://praias.praiascams.workers.dev/praias.m3u</code>
    <button class="copy" data-copy="link" type="button" data-en="Copy link">Copiar link</button>
   </div>
   <p class="mine" id="mine" hidden></p>
@@ -138,7 +138,7 @@ summary{cursor:pointer;font-weight:500;min-height:32px}
    <h3 class="sub" data-en="Add a one-tap Praias icon to your Home Screen">Põe um ícone Praias no ecrã principal</h3>
    <p class="small" style="margin:0 0 14px" data-en="One tap opens VLC with the latest list. It uses the Shortcuts app, which comes with your iPhone.">Um toque abre o VLC com a lista mais recente. Usa a app Atalhos, que já vem no iPhone.</p>
    <ol class="steps">
-    <li data-en="Copy the shortcut link:&lt;br&gt;&lt;code id=&quot;vlclink&quot; class=&quot;sc&quot;&gt;vlc-x-callback://x-callback-url/stream?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsota1977%2Fsota77%2Fmaster%2Fpraias.m3u&lt;/code&gt;&lt;button class=&quot;copy&quot; data-copy=&quot;vlclink&quot; type=&quot;button&quot;&gt;Copy shortcut link&lt;/button&gt;">Copia o link do atalho:<br><code id="vlclink" class="sc">vlc-x-callback://x-callback-url/stream?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsota1977%2Fsota77%2Fmaster%2Fpraias.m3u</code><button class="copy" data-copy="vlclink" type="button">Copiar link do atalho</button></li>
+    <li data-en="Copy the shortcut link:&lt;br&gt;&lt;code id=&quot;vlclink&quot; class=&quot;sc&quot;&gt;vlc-x-callback://x-callback-url/stream?url=https%3A%2F%2Fpraias.praiascams.workers.dev%2Fpraias.m3u&lt;/code&gt;&lt;button class=&quot;copy&quot; data-copy=&quot;vlclink&quot; type=&quot;button&quot;&gt;Copy shortcut link&lt;/button&gt;">Copia o link do atalho:<br><code id="vlclink" class="sc">vlc-x-callback://x-callback-url/stream?url=https%3A%2F%2Fpraias.praiascams.workers.dev%2Fpraias.m3u</code><button class="copy" data-copy="vlclink" type="button">Copiar link do atalho</button></li>
     <li data-en="Open the &lt;b class=&quot;ui&quot;&gt;Shortcuts&lt;/b&gt; app and tap &lt;b class=&quot;ui&quot;&gt;+&lt;/b&gt; at the top right.">Abre a app <b class="ui">Atalhos</b> e toca em <b class="ui">+</b> no canto superior direito.</li>
     <li data-en="Tap &lt;b class=&quot;ui&quot;&gt;Search Actions&lt;/b&gt;, type &lt;b class=&quot;ui&quot;&gt;Open URLs&lt;/b&gt; and tap it.">Toca em <b class="ui">Pesquisar ações</b>, escreve <b class="ui">Abrir URL</b> e toca nessa ação.</li>
     <li data-en="Tap the blue &lt;b class=&quot;ui&quot;&gt;URL&lt;/b&gt; word in the action and paste the shortcut link.">Toca na palavra azul <b class="ui">URL</b> na ação e cola o link do atalho.</li>
@@ -262,7 +262,7 @@ summary{cursor:pointer;font-weight:500;min-height:32px}
   setLang(q || saved || (/^pt/i.test(navigator.language || '') ? 'pt' : 'en'));
 
   /* Favourites: tick cams, the links on the page become a personal playlist with those first */
-  const LIST = 'https://raw.githubusercontent.com/sota1977/sota77/master/praias.m3u';
+  const LIST = 'https://praias.praiascams.workers.dev/praias.m3u';
   const RELAY = 'https://praias.praiascams.workers.dev';
   const key = n => n.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   let favs = []; try { favs = JSON.parse(localStorage.getItem('praias-favs') || '[]'); } catch (e) {}
